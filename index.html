@@ -481,13 +481,90 @@ height:340px;
   .paso h4{font-size:17.5px;margin-bottom:10px;}
   .paso p{font-size:14px;color:var(--texto-sec);font-weight:300;}
 
-  /* ---------- Opiniones ---------- */
-  .opiniones-wrap{overflow:hidden;position:relative;}
-  .opiniones-track{
+ /* ================= TESTIMONIOS ================= */
+
+#opiniones{
+    background:#f8fafc;
+}
+
+.opiniones-wrap{
+    overflow:visible;
+}
+
+.opiniones-header{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.opiniones-track{
     display:grid;
     grid-template-columns:repeat(3,1fr);
     gap:26px;
-    transform:none !important;
+    margin-top:55px;
+}
+
+.opinion-card{
+    background:#fff;
+    border:1px solid var(--borde);
+    box-shadow:0 8px 25px rgba(15,76,129,.05);
+    border-radius:var(--radio);
+    padding:34px 30px;
+    transition:transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+
+.opinion-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 45px rgba(15,76,129,.1);
+}
+
+.estrellas{
+    color:#2dd4bf;
+    font-size:14px;
+    letter-spacing:4px;
+    margin-bottom:22px;
+}
+
+.comentario{
+    font-size:.98rem;
+    line-height:1.75;
+    color:#4b5563;
+    font-weight:400;
+    margin-bottom:28px;
+    min-height:auto;
+}
+
+.opinion-autor{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.opinion-autor img{
+    width:54px;
+    height:54px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.opinion-autor h5{
+    font-size:1rem;
+    font-weight:700;
+    color:#1f2937;
+    margin-bottom:2px;
+}
+
+.opinion-autor span{
+    color:#9ca3af;
+    font-size:.95rem;
+}
+
+/* Ocultamos los puntos porque la imagen no los tiene */
+
+.opiniones-dots{
+    display:none;
 }
 
 .opinion-card{
@@ -906,9 +983,14 @@ height:340px;
 <!-- ================= OPINIONES ================= -->
 <section class="seccion seccion-gris" id="opiniones">
   <div class="contenedor">
-    <div class="encabezado-seccion aos aos-up">
-      <p class="eyebrow">Opiniones</p>
-      <h2>La confianza de quienes ya nos eligieron</h2>
+    <div class="opiniones-header">
+      <div class="encabezado-seccion aos aos-up" style="max-width:620px;margin-bottom:0;">
+        <p class="eyebrow">Opiniones</p>
+        <h2>La confianza de quienes ya nos eligieron</h2>
+      </div>
+      <a href="#contacto" class="btn btn-oro aos aos-up" data-ripple>
+        Dejar mi reseña <i class="fa-solid fa-pen-to-square"></i>
+      </a>
     </div>
     <div class="opiniones-wrap">
       <div class="opiniones-track" id="opinionesTrack"></div>
@@ -916,6 +998,7 @@ height:340px;
     <div class="opiniones-dots" id="opinionesDots"></div>
   </div>
 </section>
+
 
 <!-- ================= FAQ ================= -->
 <section class="seccion" id="faq">
